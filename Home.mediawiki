@@ -1,1 +1,1 @@
-Informe de Trabajo Final de Herramientas de IA
+Aplicación de Herramientas de Análisis de Datos con Pandas en un Entorno Académico 
